@@ -1,0 +1,25 @@
+/* Riverside Strikers — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it on a dark page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0f172a; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.stage { padding: 12px; text-align: center; }
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #22a355;
+}
+.note {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 8px 0 0;
+}
